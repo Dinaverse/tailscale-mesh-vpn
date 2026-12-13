@@ -57,3 +57,7 @@ Two real failures traced back to this mesh are documented in depth in the [lab-t
 ---
 
 *Part of the [Dinaverse](https://github.com/Dinaverse/Dinaverse) portfolio, documenting the real networking layer underneath every other repo here.*
+
+## License
+
+See [LICENSING.md](LICENSING.md) for the exact scope.
